@@ -3,14 +3,15 @@
 import os
 
 RECIPE_LINES = [
-    "ONE POUND BANANA CAKE",
-    "1 pound (454g) each: flour, soft butter, sugar, eggs (8-9 large, 454g shelled), very ripe bananas; plus 2 tsp baking powder, 1 tsp salt, 2 tsp vanilla.",
-    "Heat oven 175C (350F). Grease/line two 9x5-inch loaf pans.",
-    "Beat butter+sugar 4-5 min, pale, fluffy. Eggs one at a time, then vanilla. Mash bananas smooth, mix in. Fold flour, baking powder, salt gently, just combined, no dry streaks. Divide, smooth tops.",
-    "Bake 60-70 min (check 55) until golden: skewer moist crumbs, top springs back lightly, edges pull from pans. Cool 15 min in pans, then rack; slice cool.",
-    "Tender moist crumb, caramel-banana butter aroma, banana every bite.",
-    "Variations (five pounds stay): 1) Brown butter cooled soft, 2 tsp cinnamon, 120g toasted walnuts. 2) Swirl: 30g cocoa + 1 tsp espresso in 1/3 batter.",
-    "Tips: 1) Moist: black-spotted bananas, stop at last streak; overmixing toughens. 2) Even rise: room-temp butter/eggs cream well, fold gently. 3) Banana flavour: wrap, rest overnight; taste deepens.",
+    "ONE POUND BANANA CAKE: crackly, damp crumb, banana-butter perfume, banana every bite.",
+    "1lb/454g each: flour, 20C butter, sugar, eggs (8-9, shelled), peeled very ripe bananas (4-5, black); +10g baking powder, 5g salt, 5g vanilla.",
+    "1) Oven 175C/350F mid-rack; line two greased 9x5in loaves.",
+    "2) Whisk flour+baking powder+salt. Cream butter+sugar 4-5 min pale/fluffy.",
+    "3) Eggs one by one, 30s each; curdled? +15g flour. +vanilla.",
+    "4) Mash bananas, pea bits left; fold in; dry mix 3 lots, streak-free.",
+    "5) Fill 2/3, level. Bake 60-70 min: springs back, moist-crumb skewer, 96C/205F. Cool 15 min, rack 1h; slice cool.",
+    "Variations: 1) Caramel crown: bases 60g butter+80g brown sugar+banana slices; flip warm. 2) Brown-butter walnut: brown butter, soft+2 tsp cinnamon+120g walnuts.",
+    "Tips: 1) Moist: weigh bananas peeled (<454g=dry); moist crumbs=done, clean=overbaked. 2) Even rise: creaming traps air; level tops, door shut 45 min. 3) Banana flavour: black fruit+salt wakes flavour; wrap overnight, aroma grows.",
 ]
 
 ENTRY = "\n".join(RECIPE_LINES)
